@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "generated_at_epoch": 1788765885.1330488,
+  "overall": "PASS",
+  "status": {
+    "PREFLIGHT": "PASS",
+    "MODEL_LOAD": "PASS",
+    "BASE_EQUIVALENCE": "PASS",
+    "RESIDUAL_FINITE": "PASS",
+    "RESIDUAL_LIMIT": "PASS",
+    "LOW_PASS_FILTER": "PASS",
+    "FINAL_ACTION_LIMIT": "PASS",
+    "INVALID_ACTION_GUARD": "PASS",
+    "NO_CONFIDENCE_GATE": "PASS",
+    "DAY6_PATH_ISOLATION": "PASS",
+    "DAY5_UNCHANGED": "PASS",
+    "LIVE_ROUNDS": "PASS"
+  },
+  "details": {
+    "PREFLIGHT": {
+      "required_file_count": 20,
+      "versions": {
+        "numpy": "1.26.4",
+        "opencv": "4.8.1",
+        "gymnasium": "0.29.1",
+        "stable_baselines3": "2.3.2"
+      }
+    },
+    "MODEL_LOAD": {
+      "path": "models/sac_smoke.zip",
+      "sha256": "21682552bea0970e59072f04f66c77d75d6e097d7caa90520be87f4ee30e6920",
+      "observation_shape": [
+        10
+      ],
+      "action_shape": [
+        4
+      ],
+      "sample_action": [
+        -0.0005721240304410458,
+        0.0006284480914473534,
+        -2.92900949716568e-05,
+        -0.006250135600566864
+      ]
+    },
+    "BASE_EQUIVALENCE": {
+      "samples": 3,
+      "tolerance": 0.0
+    },
+    "RESIDUAL_FINITE": {
+      "base_action": [
+        0.002400000113993883,
+        -0.001600000075995922,
+        0.000800000037997961,
+        0.03199999779462814
+      ],
+      "raw_residual": [
+        -0.0005721240304410458,
+        0.0006284480914473534,
+        -2.92900949716568e-05,
+        -0.006250135600566864
+      ],
+      "mapped_residual": [
+        -0.00011442483082646504,
+        0.00012568963575176895,
+        -5.8580044424161315e-06,
+        -0.001250027446076274
+      ],
+      "filtered_residual": [
+        -2.860620770661626e-05,
+        3.142240893794224e-05,
+        -1.4645011106040329e-06,
+        -0.0003125068615190685
+      ],
+      "final_action": [
+        0.0023713938426226377,
+        -0.0015685777179896832,
+        0.0007985355332493782,
+        0.03168749064207077
+      ],
+      "residual_enabled": true,
+      "residual_valid": true,
+      "fallback_reason": ""
+    },
+    "RESIDUAL_LIMIT": {
+      "mapped": [
+        0.0010000000474974513,
+        -0.0010000000474974513,
+        0.0010000000474974513,
+        -0.01745329238474369
+      ],
+      "limit": [
+        0.0010000000474974513,
+        0.0010000000474974513,
+        0.0010000000474974513,
+        0.01745329238474369
+      ]
+    },
+    "LOW_PASS_FILTER": {
+      "alpha": 0.25,
+      "first": [
+        0.0002500000118743628,
+        0.0002500000118743628,
+        0.0002500000118743628,
+        0.004363323096185923
+      ],
+      "second": [
+        0.00043750001350417733,
+        0.00043750001350417733,
+        0.00043750001350417733,
+        0.007635815534740686
+      ],
+      "after_reset": [
+        0.0002500000118743628,
+        0.0002500000118743628,
+        0.0002500000118743628,
+        0.004363323096185923
+      ]
+    },
+    "FINAL_ACTION_LIMIT": {
+      "positive": [
+        0.004999999888241291,
+        0.004999999888241291,
+        0.004999999888241291,
+        0.0872664600610733
+      ],
+      "negative": [
+        -0.004999999888241291,
+        -0.004999999888241291,
+        -0.004999999888241291,
+        -0.0872664600610733
+      ],
+      "limit": [
+        0.004999999888241291,
+        0.004999999888241291,
+        0.004999999888241291,
+        0.0872664600610733
+      ]
+    },
+    "INVALID_ACTION_GUARD": {
+      "fallbacks": {
+        "nan": "model action contains NaN or Inf",
+        "inf": "model action contains NaN or Inf",
+        "wrong_dimension": "model action shape is (3,)",
+        "exception": "inference RuntimeError: injected inference failure"
+      },
+      "executor_calls": 1
+    },
+    "NO_CONFIDENCE_GATE": {
+      "file": "residual_env.py",
+      "ast_nodes": 3106,
+      "confidence_references": 0
+    },
+    "DAY6_PATH_ISOLATION": {
+      "symlinks": 0,
+      "absolute_path_hits": 0,
+      "model_serialization_hits": 0,
+      "module_paths": {
+        "residual_env": "residual_env.py",
+        "day4_env": "day4_env.py",
+        "visual_grasp_v5": "visual_grasp_v5.py",
+        "grasp_geometry_v5": "grasp_geometry_v5.py",
+        "numpy": "vendor/numpy/__init__.py",
+        "cv2": "vendor/cv2/__init__.py",
+        "gymnasium": "vendor/gymnasium/__init__.py",
+        "stable_baselines3": "vendor/stable_baselines3/__init__.py"
+      }
+    },
+    "DAY5_UNCHANGED": {
+      "sha256": "2ee2feece30cfa6bce7f8960b7a4b3362d6d02cf7176ff8150147ff32d868155",
+      "files": 2099,
+      "directories": 281,
+      "symlinks": 4,
+      "other": 0
+    },
+    "LIVE_ROUNDS": {
+      "preconditions": {
+        "display": ":0",
+        "ros_domain_id": "88",
+        "ign_partition": "day6_ubuntu",
+        "packages": {
+          "ros_ign_gazebo": "/opt/ros/humble",
+          "ros_gz_bridge": "/opt/ros/humble",
+          "controller_manager": "/opt/ros/humble",
+          "moveit_ros_move_group": "/opt/ros/humble",
+          "robot_state_publisher": "/opt/ros/humble"
+        }
+      },
+      "rounds": [
+        {
+          "residual_enabled": false,
+          "seed": 20260902,
+          "steps": 4,
+          "return": 51.969538582488894,
+          "terminated": true,
+          "truncated": false,
+          "success": true,
+          "reset_ok": true,
+          "nonzero_residual": false
+        },
+        {
+          "residual_enabled": true,
+          "seed": 20260903,
+          "steps": 4,
+          "return": 51.95244466885924,
+          "terminated": true,
+          "truncated": false,
+          "success": true,
+          "reset_ok": true,
+          "nonzero_residual": true
+        }
+      ]
+    }
+  },
+  "parameters": {
+    "fusion": "clip(base_action + low_pass(mapped_sac_residual))",
+    "final_limit_m": 0.005,
+    "final_yaw_limit_deg": 5.0,
+    "residual_limit_m": 0.001,
+    "residual_yaw_limit_deg": 1.0,
+    "low_pass_alpha": 0.25
+  }
+}

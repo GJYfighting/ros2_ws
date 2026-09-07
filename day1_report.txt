@@ -1,0 +1,514 @@
+========== DAY 1 ENVIRONMENT ==========
+date=2026-08-03T13:32:07+08:00
+user=ubuntu
+workspace=/home/ubuntu/ros2_ws
+ros_distro=humble
+camera_type=GEMINI
+python=/usr/bin/python3
+Python 3.10.12
+kernel=6.8.0-136-generic
+ubuntu=Ubuntu 22.04.5 LTS
+repo_commit=UNKNOWN
+
+========== INITIAL GIT STATUS ==========
+?? .gitattributes
+?? example/
+?? jetarm_6dof_description/
+?? robot_gazebo/
+?? robot_moveit_config/
+?? yolov8/
+Starting >>> jetarm_6dof_description
+Starting >>> robot_gazebo
+--- output: robot_gazebo
+running develop
+running egg_info
+creating robot_gazebo.egg-info
+writing robot_gazebo.egg-info/PKG-INFO
+writing dependency_links to robot_gazebo.egg-info/dependency_links.txt
+writing entry points to robot_gazebo.egg-info/entry_points.txt
+writing requirements to robot_gazebo.egg-info/requires.txt
+writing top-level names to robot_gazebo.egg-info/top_level.txt
+writing manifest file 'robot_gazebo.egg-info/SOURCES.txt'
+reading manifest file 'robot_gazebo.egg-info/SOURCES.txt'
+writing manifest file 'robot_gazebo.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ubuntu/ros2_ws/install/robot_gazebo/lib/python3.10/site-packages/robot-gazebo.egg-link (link to .)
+
+Installed /home/ubuntu/ros2_ws/build/robot_gazebo
+running symlink_data
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/ament_index
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/ament_index/resource_index
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/ament_index/resource_index/packages
+symbolically linking /home/ubuntu/ros2_ws/build/robot_gazebo/resource/robot_gazebo -> /home/ubuntu/ros2_ws/install/robot_gazebo/share/ament_index/resource_index/packages
+symbolically linking /home/ubuntu/ros2_ws/build/robot_gazebo/package.xml -> /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/launch
+symbolically linking /home/ubuntu/ros2_ws/build/robot_gazebo/launch/ros_ign_bridge.launch.py -> /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/launch
+symbolically linking /home/ubuntu/ros2_ws/build/robot_gazebo/launch/spawn_model.launch.py -> /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/launch
+symbolically linking /home/ubuntu/ros2_ws/build/robot_gazebo/launch/worlds.launch.py -> /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/launch
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/urdf
+symbolically linking /home/ubuntu/ros2_ws/build/robot_gazebo/urdf/robot.gazebo.xacro -> /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/urdf
+symbolically linking /home/ubuntu/ros2_ws/build/robot_gazebo/urdf/camera.gazebo.xacro -> /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/urdf
+symbolically linking /home/ubuntu/ros2_ws/build/robot_gazebo/urdf/jetarm.gazebo.xacro -> /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/urdf
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/config
+symbolically linking /home/ubuntu/ros2_ws/build/robot_gazebo/config/robot_config.yaml -> /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/config
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/worlds
+symbolically linking /home/ubuntu/ros2_ws/build/robot_gazebo/worlds/grasp_table.sdf -> /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/worlds
+symbolically linking /home/ubuntu/ros2_ws/build/robot_gazebo/worlds/empty.sdf -> /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/worlds
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/meshes
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/meshes/bed
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/meshes/bookshelft
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/meshes/chair
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/meshes/cupboard
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/meshes/sofa
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/meshes/table
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/meshes/tea_table
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/meshes/wpr1
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/models
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/models/bed
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/models/bottles
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/models/cupboard
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/models/table
+creating /home/ubuntu/ros2_ws/install/robot_gazebo/share/robot_gazebo/models/chair
+---
+Finished <<< robot_gazebo [0.96s]
+--- output: jetarm_6dof_description
+running develop
+running egg_info
+creating jetarm_6dof_description.egg-info
+writing jetarm_6dof_description.egg-info/PKG-INFO
+writing dependency_links to jetarm_6dof_description.egg-info/dependency_links.txt
+writing entry points to jetarm_6dof_description.egg-info/entry_points.txt
+writing requirements to jetarm_6dof_description.egg-info/requires.txt
+writing top-level names to jetarm_6dof_description.egg-info/top_level.txt
+writing manifest file 'jetarm_6dof_description.egg-info/SOURCES.txt'
+reading manifest file 'jetarm_6dof_description.egg-info/SOURCES.txt'
+writing manifest file 'jetarm_6dof_description.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ubuntu/ros2_ws/install/jetarm_6dof_description/lib/python3.10/site-packages/jetarm-6dof-description.egg-link (link to .)
+
+Installed /home/ubuntu/ros2_ws/build/jetarm_6dof_description
+running symlink_data
+creating /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/ament_index
+creating /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/ament_index/resource_index
+creating /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/ament_index/resource_index/packages
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/resource/jetarm_6dof_description -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/ament_index/resource_index/packages
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/package.xml -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description
+creating /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/launch
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/launch/description.launch -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/launch
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/launch/joints_gui.launch -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/launch
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/launch/jetarm_rviz_view.launch -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/launch
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/launch/just_rviz.launch -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/launch
+creating /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/urdf
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/urdf/arm.urdf.xacro -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/urdf
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/urdf/gripper.urdf.xacro -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/urdf
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/urdf/connect.urdf.xacro -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/urdf
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/urdf/jetarm_6dof_description.urdf.xacro -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/urdf
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/urdf/depth_camera.urdf.xacro -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/urdf
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/urdf/jetarm_6dof_robot.urdf.xacro -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/urdf
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/urdf/materials.xacro -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/urdf
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/urdf/usb_cam.urdf.xacro -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/urdf
+creating /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/rviz
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/rviz/jetarm.rviz -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/rviz
+creating /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/gazebo
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/gazebo/jetarm.transmission.xacro -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/gazebo
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/gazebo/jetarm.gazebo.xacro -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/gazebo
+creating /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes
+creating /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/arm
+creating /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/gripper_link.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK5_WHITE.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK4_USB_CAM.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK4_USB_CAM_GREEN.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK2.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/gripper_link_collision.stl -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_BASE.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/servo_link2_collision.stl -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK3_GREEN.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/servo_link1.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/link3_collision.stl -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK2_GREEN.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_BASE_BLACK.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_BASE_GREEN.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK2_BLACK.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK3_BLACK.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/servo_link2.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_BASE_WHITE.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK4_GEMINI_BLACK.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK3_WHITE.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/link5.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/link4.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK1_GREEN.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK4_USB_CAM_WHITE.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK4_GEMINI.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK2_WHITE.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK1_BLACK.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK1.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/link4_collision.stl -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_BASE_SCREEN.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK4_GEMINI_GREEN.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/link3.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK4_GEMINI_WHITE.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/link2.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK4_USB_CAM_BLACK.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK5.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/JetArm_6DOF_LINK3.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/jetarm_6dof/link2_collision.stl -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/jetarm_6dof
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/Gripper_Base.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/
+creating /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/gripper
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/gripper/l_out_link.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/gripper
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/gripper/l_link.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/gripper
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/gripper/r_out_link.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/gripper
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/gripper/l_in_link.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/gripper
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/gripper/r_link.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/gripper
+symbolically linking /home/ubuntu/ros2_ws/build/jetarm_6dof_description/meshes/gripper/r_in_link.STL -> /home/ubuntu/ros2_ws/install/jetarm_6dof_description/share/jetarm_6dof_description/meshes/gripper
+---
+Finished <<< jetarm_6dof_description [0.97s]
+Starting >>> robot_moveit_config
+--- output: robot_moveit_config
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/ubuntu/ros2_ws/build/robot_moveit_config
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/ament_index/resource_index/package_run_dependencies/robot_moveit_config
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/ament_index/resource_index/parent_prefix_path/robot_moveit_config
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/environment/ament_prefix_path.sh
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/environment/ament_prefix_path.dsv
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/environment/path.sh
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/environment/path.dsv
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/local_setup.bash
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/local_setup.sh
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/local_setup.zsh
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/local_setup.dsv
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/package.dsv
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/ament_index/resource_index/packages/robot_moveit_config
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/cmake/robot_moveit_configConfig.cmake
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/cmake/robot_moveit_configConfig-version.cmake
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/package.xml
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/launch/demo.launch.py
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/launch/move_group.launch.py
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/launch/moveit_rviz.launch.py
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/launch/rsp.launch.py
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/launch/setup_assistant.launch.py
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/launch/spawn_controllers.launch.py
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/launch/static_virtual_joint_tfs.launch.py
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/launch/warehouse_db.launch.py
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/config/initial_positions.yaml
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/config/jetarm_6dof.ros2_control.xacro
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/config/jetarm_6dof.srdf
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/config/jetarm_6dof.urdf.xacro
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/config/joint_limits.yaml
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/config/kinematics.yaml
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/config/moveit.rviz
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/config/moveit_controllers.yaml
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/config/pilz_cartesian_limits.yaml
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/config/ros2_controllers.yaml
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/config/sensors_3d.yaml
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/.setup_assistant
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/rviz/moveit.rviz
+-- Symlinking: /home/ubuntu/ros2_ws/install/robot_moveit_config/share/robot_moveit_config/rviz/moveit_empty.rviz
+---
+Finished <<< robot_moveit_config [0.77s]
+
+Summary: 3 packages finished [1.91s]
+[92mjoint_state_broadcaster[0m joint_state_broadcaster/JointStateBroadcaster          [92mactive[0m
+[92marm_controller         [0m joint_trajectory_controller/JointTrajectoryController  [92mactive[0m
+[92mgripper_controller     [0m joint_trajectory_controller/JointTrajectoryController  [92mactive[0m
+command interfaces
+	[94mjoint1/position [available] [claimed][0m
+	[94mjoint2/position [available] [claimed][0m
+	[94mjoint3/position [available] [claimed][0m
+	[94mjoint4/position [available] [claimed][0m
+	[94mjoint5/position [available] [claimed][0m
+	[94mr_joint/position [available] [claimed][0m
+state interfaces
+	joint1/effort
+	joint1/position
+	joint1/velocity
+	joint2/effort
+	joint2/position
+	joint2/velocity
+	joint3/effort
+	joint3/position
+	joint3/velocity
+	joint4/effort
+	joint4/position
+	joint4/velocity
+	joint5/effort
+	joint5/position
+	joint5/velocity
+	l_in_joint_mimic/effort
+	l_in_joint_mimic/position
+	l_in_joint_mimic/velocity
+	l_joint_mimic/effort
+	l_joint_mimic/position
+	l_joint_mimic/velocity
+	l_out_joint_mimic/effort
+	l_out_joint_mimic/position
+	l_out_joint_mimic/velocity
+	r_in_joint_mimic/effort
+	r_in_joint_mimic/position
+	r_in_joint_mimic/velocity
+	r_joint/effort
+	r_joint/position
+	r_joint/velocity
+	r_out_joint_mimic/effort
+	r_out_joint_mimic/position
+	r_out_joint_mimic/velocity
+Some, but not all, publishers are offering QoSDurabilityPolicy.TRANSIENT_LOCAL. Falling back to QoSDurabilityPolicy.VOLATILE as it will connect to all publishers
+header:
+  stamp:
+    sec: 32
+    nanosec: 120000000
+  frame_id: base_link
+name:
+- joint2
+- joint3
+- joint5
+- joint1
+- joint4
+- r_joint
+- l_joint_mimic
+- l_in_joint_mimic
+- l_out_joint_mimic
+- r_in_joint_mimic
+- r_out_joint_mimic
+position:
+- -0.008227725798418257
+- -0.0019293406010252182
+- 0.0011151004034548162
+- 0.00021390561829430765
+- -0.009097958531653494
+- -0.009016225638111048
+- 0.009016233233056819
+- 0.009017402994409927
+- -0.009016231335968334
+- 0.009017968479918599
+- -0.009016232954288838
+velocity:
+- -4.85722573273506e-17
+- 5.551115123125783e-17
+- 1.3877787807814457e-17
+- 3.469446951953614e-18
+- 3.885780586188048e-16
+- 2.220446049250313e-16
+- 0.0
+- 0.0
+- 2.220446049250313e-16
+- 5.551115123125783e-17
+- 0.0
+effort:
+- 0.005836449098230738
+- 0.004544489364104658
+Type: sensor_msgs/msg/JointState
+
+Publisher count: 3
+
+Node name: joint_state_publisher
+Node namespace: /
+Topic type: sensor_msgs/msg/JointState
+Endpoint type: PUBLISHER
+GID: 01.0f.17.54.23.1f.8d.2e.00.00.00.00.00.00.14.03.00.00.00.00.00.00.00.00
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Node name: ros_gz_bridge
+Node namespace: /
+Topic type: sensor_msgs/msg/JointState
+Endpoint type: PUBLISHER
+GID: 01.0f.17.54.2a.1f.e3.5b.00.00.00.00.00.00.16.03.00.00.00.00.00.00.00.00
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Node name: joint_state_broadcaster
+Node namespace: /
+Topic type: sensor_msgs/msg/JointState
+Endpoint type: PUBLISHER
+GID: 01.0f.17.54.65.1f.69.23.00.00.00.00.00.00.53.03.00.00.00.00.00.00.00.00
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 1
+
+Node name: robot_state_publisher
+Node namespace: /
+Topic type: sensor_msgs/msg/JointState
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.17.54.25.1f.e5.17.00.00.00.00.00.00.16.04.00.00.00.00.00.00.00.00
+QoS profile:
+  Reliability: BEST_EFFORT
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+clock:
+  sec: 46
+  nanosec: 740000000
+---
+/world/robot_world/control
+/world/robot_world/control/state
+/world/robot_world/create
+/world/robot_world/create_multiple
+/world/robot_world/remove
+/world/robot_world/set_pose
+/world/robot_world/set_pose_vector
+/world/robot_world/state
+/world/robot_world/state_async
+data: true
+
+/depth_cam/depth_cam [sensor_msgs/msg/Image]
+/depth_cam/rgb/camera_info [sensor_msgs/msg/CameraInfo]
+========== IMAGE METADATA ==========
+发现图像话题数量：1
+
+--- /depth_cam/depth_cam ---
+height: 400
+width: 640
+encoding: rgb8
+is_bigendian: 0
+step: 1920
+========== CAMERA INFO ==========
+发现CameraInfo话题数量：1
+
+--- /depth_cam/rgb/camera_info ---
+[0m[INFO] [1785736597.943623026] [tf2_echo]: Waiting for transform base_link ->  depth_cam_frame: Invalid frame ID "base_link" passed to canTransform argument target_frame - frame does not exist[0m
+At time 113.220000000
+- Translation: [0.013, -0.014, 0.289]
+- Rotation: in Quaternion (xyzw) [-0.626, 0.626, 0.330, -0.330]
+- Rotation: in RPY (radian) [2.171, -0.000, -1.571]
+- Rotation: in RPY (degree) [124.417, -0.000, -90.000]
+- Matrix:
+ -0.000 -0.565 -0.825  0.013
+ -1.000  0.000  0.000 -0.014
+  0.000  0.825 -0.565  0.289
+  0.000  0.000  0.000  1.000
+At time 113.520000000
+- Translation: [0.013, -0.014, 0.289]
+- Rotation: in Quaternion (xyzw) [-0.626, 0.626, 0.330, -0.330]
+- Rotation: in RPY (radian) [2.171, -0.000, -1.571]
+- Rotation: in RPY (degree) [124.417, -0.000, -90.000]
+- Matrix:
+ -0.000 -0.565 -0.825  0.013
+ -1.000  0.000  0.000 -0.014
+  0.000  0.825 -0.565  0.289
+  0.000  0.000  0.000  1.000
+At time 113.760000000
+- Translation: [0.013, -0.014, 0.289]
+- Rotation: in Quaternion (xyzw) [-0.626, 0.626, 0.330, -0.330]
+- Rotation: in RPY (radian) [2.171, -0.000, -1.571]
+- Rotation: in RPY (degree) [124.417, -0.000, -90.000]
+- Matrix:
+ -0.000 -0.565 -0.825  0.013
+ -1.000  0.000  0.000 -0.014
+  0.000  0.825 -0.565  0.289
+  0.000  0.000  0.000  1.000
+At time 114.60000000
+- Translation: [0.013, -0.014, 0.289]
+- Rotation: in Quaternion (xyzw) [-0.626, 0.626, 0.330, -0.330]
+- Rotation: in RPY (radian) [2.171, -0.000, -1.571]
+- Rotation: in RPY (degree) [124.417, -0.000, -90.000]
+- Matrix:
+ -0.000 -0.565 -0.825  0.013
+ -1.000  0.000  0.000 -0.014
+  0.000  0.825 -0.565  0.289
+  0.000  0.000  0.000  1.000
+At time 114.300000000
+- Translation: [0.013, -0.014, 0.289]
+- Rotation: in Quaternion (xyzw) [-0.626, 0.626, 0.330, -0.330]
+- Rotation: in RPY (radian) [2.171, -0.000, -1.571]
+/tf [tf2_msgs/msg/TFMessage]
+/tf_static [tf2_msgs/msg/TFMessage]
+========== MOVE_GROUP START CHECK ==========
+[PASS] /move_group节点正在运行
+[PASS] compute_ik服务存在
+[PASS] compute_fk服务存在
+[PASS] plan_kinematic_path服务存在
+
+失败项数量：0
+STEP30_RESULT=PASS
+/compute_fk
+/compute_ik
+/get_planning_scene
+/plan_kinematic_path
+/arm_controller/follow_joint_trajectory
+/execute_trajectory
+/gripper_controller/follow_joint_trajectory
+/move_action
+
+========================================
+          DAY 1 FINAL CHECK
+========================================
+[FAIL] joint_state_broadcaster不是active
+[FAIL] arm_controller不是active
+[FAIL] gripper_controller不是active
+[PASS] /joint_states可以收到一帧数据
+[PASS] /clock可以收到仿真时间
+[PASS] 存在ROS图像话题
+[PASS] 存在CameraInfo话题
+检测到的图像编码： 32FC1 rgb8
+[PASS] 存在RGB图像
+[PASS] 存在深度图像
+[FAIL] 相机TF无效
+[PASS] Ignition set_pose服务存在
+[PASS] MoveIt move_group已启动
+[PASS] MoveIt compute_ik服务存在
+[PASS] Day 1备份文件存在
+[PASS] Day 1报告文件存在
+
+失败项数量：4
+DAY1_RESULT=NOT_PASS
+
+========================================
+      DAY 1 CONTROLLER RECHECK
+========================================
+
+========== 原始控制器状态 ==========
+[INFO] [1785736922.491259455] [_ros2cli_9402]: waiting for service /controller_manager/list_controllers to become available...
+joint_state_broadcaster joint_state_broadcaster/JointStateBroadcaster          active
+arm_controller          joint_trajectory_controller/JointTrajectoryController  active
+gripper_controller      joint_trajectory_controller/JointTrajectoryController  active
+
+========== 自动验收 ==========
+[PASS] joint_state_broadcaster：active
+[PASS] arm_controller：active
+[PASS] gripper_controller：active
+
+控制器失败项数量：0
+DAY1_CONTROLLER_RECHECK=PASS
+DAY1_FINAL_RESULT=PASS

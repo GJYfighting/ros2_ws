@@ -1,0 +1,25 @@
+DAY 2 RGB-D RED-BLOCK PERCEPTION REPORT
+timestamp_local=2026-08-04 09:31:32
+opencv_version=4.5.4
+numpy_version=1.21.5
+total_synchronized_frames=200
+detected_frames=200
+detection_rate=1.000000
+synchronized_wall_rate_hz=3.987020
+tf_failures=0
+tf_latest_fallbacks=1
+median_center_base_m=0.297601,-0.014475,0.036982
+std_center_base_m=0.000002,0.000000,0.000002
+expected_center_base_m=0.320000,0.000000,0.025000
+absolute_center_error_m=0.022399,0.014475,0.011982
+center_tolerance_m=0.040000,0.040000,0.025000
+median_confidence=0.979542
+criterion_detection_rate_ge_0.95=True
+criterion_median_confidence_ge_0.70=True
+criterion_center_within_tolerance=True
+DAY2_FINAL_RESULT=PASS
+
+relocation_test_position_a_expected_base_m=0.28,0.06,0.025
+relocation_test_position_b_expected_base_m=0.36,-0.06,0.025
+relocation_direction_check=PASS
+DAY2_RELOCATION_RESULT=PASS

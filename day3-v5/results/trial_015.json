@@ -1,0 +1,165 @@
+{
+  "trial_id": 15,
+  "case_id": "r3c3_sample2",
+  "grid_row": 3,
+  "grid_col": 3,
+  "repeat": 2,
+  "planned_base_xyz": [
+    0.30414609759348743,
+    0.0034945662159747773,
+    0.025
+  ],
+  "planned_world_xyz": [
+    0.10414609759348742,
+    0.0034945662159747773,
+    0.775
+  ],
+  "config_sha256": "25063452a01a33f147f8c20bef98574f2e100313c9ca92df38909b5d69346d73",
+  "start_wall_time": "2026-08-25T12:09:30.644+08:00",
+  "end_wall_time": "2026-08-25T12:09:54.839+08:00",
+  "cycle_wall_sec": 24.195525276998524,
+  "success": true,
+  "failure_reason": "",
+  "failure_detail": "",
+  "visual_detected": true,
+  "visual_center_x": 0.30463460087776184,
+  "visual_center_y": 0.0028802063316106796,
+  "visual_center_z": 0.02535099968269596,
+  "visual_std_x": 6.950326422735772e-07,
+  "visual_std_y": 8.94910053995722e-09,
+  "visual_std_z": 1.121916401045526e-06,
+  "visual_surface_x": 0.30463460087776184,
+  "visual_surface_y": 0.0028802063316106796,
+  "visual_surface_z": 0.05035099968269596,
+  "visual_confidence": 0.9793721735477448,
+  "visual_contour_angle_deg": 0.0010547777723021038,
+  "visual_contour_std_deg": 9.519719726476692e-05,
+  "visual_footprint_m": [
+    0.049982089549303055,
+    0.049982089549303055
+  ],
+  "orientation_candidates": [
+    {
+      "contour_yaw_deg": 0.0010547777723021038,
+      "symmetry": 0,
+      "feasible": false,
+      "failure_samples": [
+        "IK_FAIL: no contour-constrained IK at center=[0.30463460087776184, 0.0028802063316106796, 0.11035099968269596] axis=0.00; samples=['geometry pos=0.00035 line=0.50860 tilt=29.46', 'geometry pos=0.00035 line=0.50860 tilt=29.46', 'geometry pos=0.00033 line=0.46865 tilt=152.90']"
+      ]
+    },
+    {
+      "contour_yaw_deg": 0.0010547777723021038,
+      "symmetry": 1,
+      "feasible": true,
+      "failure_samples": [],
+      "tilt_deg": 18.95065265473326,
+      "fk_position_error_m": 1.1421171109280214e-06,
+      "fk_orientation_error_rad": 2.9802322387695312e-08,
+      "joint_motion_rad": 3.0057035552396156,
+      "minimum_joint_margin_rad": 0.5934842817928525,
+      "score": 0.15160501932152537
+    },
+    {
+      "contour_yaw_deg": 0.0010547777723021038,
+      "symmetry": 2,
+      "feasible": true,
+      "equivalent_to_symmetry": 0
+    },
+    {
+      "contour_yaw_deg": 0.0010547777723021038,
+      "symmetry": 3,
+      "feasible": true,
+      "equivalent_to_symmetry": 1
+    }
+  ],
+  "selected_orientation_deg": 90.0010547777723,
+  "selected_quaternion_xyzw": [
+    0.0002560855040327925,
+    0.9863565524163337,
+    0.0016054815916110988,
+    0.16461503076705347
+  ],
+  "selected_tilt_deg": 18.95065265473326,
+  "selected_lean_sign": 1,
+  "selected_square_symmetry": 1,
+  "selected_tcp_offset_m": [
+    -0.0010784054353632443,
+    -1.3499876099845598e-06,
+    -0.011805463670281735
+  ],
+  "expected_contact_angle": 1.197534866541895,
+  "contact_gap_m": 0.04940194460790811,
+  "contact_geometry_valid": true,
+  "contact_geometry_detail": "contact vectors unavailable left=0 right=0; aperture geometry accepted provisionally gap=0.04940 width=0.04998; lift_and_hold_required",
+  "selected_fk_position_error_m": 1.1421171109280214e-06,
+  "selected_fk_orientation_error_rad": 2.9802322387695312e-08,
+  "selected_joint_motion_rad": 3.0057035552396156,
+  "selected_pregrasp_fk_position_error_m": 9.698205518380278e-07,
+  "selected_pregrasp_fk_orientation_error_rad": 0.0,
+  "selected_descent_fk_position_error_m": 3.689146483862395e-07,
+  "selected_descent_fk_orientation_error_rad": 2.9802322387695312e-08,
+  "selected_lift_fk_position_error_m": 1.1421171109280214e-06,
+  "selected_lift_fk_orientation_error_rad": 0.0,
+  "selected_predicted_finger_lift_m": 0.08,
+  "selected_predicted_finger_horizontal_drift_m": 0.0,
+  "pregrasp_ee_xyz": [
+    0.3094389200203109,
+    0.0029378831709448317,
+    0.0995136974438983
+  ],
+  "descent_ee_xyz": [
+    0.3074483117723788,
+    0.0029186974475429914,
+    0.028835208659536135
+  ],
+  "lift_ee_xyz": [
+    0.3098211013069283,
+    0.0029415817732478845,
+    0.10969133888618163
+  ],
+  "pregrasp_joints": [
+    0.009493941168102373,
+    -1.1372724355304769,
+    -4.273550486616056e-06,
+    -1.4959179797657842,
+    -0.010832348739989145
+  ],
+  "descent_joints": [
+    0.009493009589851397,
+    -1.376231900365515,
+    -2.721717136005632e-07,
+    -1.4346091968256647,
+    -0.010012265020661885
+  ],
+  "lift_joints": [
+    0.00949416736417339,
+    -1.1051594826430808,
+    1.4280412282327187e-06,
+    -1.492481586051519,
+    -0.011055916717661545
+  ],
+  "trajectory_waypoint_count": 63,
+  "minimum_joint_margin_rad": 0.5934842817928525,
+  "minimum_collision_clearance_m": 0.001880042179452382,
+  "contact_angle": 1.1709999994761178,
+  "hold_target": 1.0809999994761177,
+  "left_contact_seen": true,
+  "right_contact_seen": true,
+  "dual_contact": true,
+  "stall_detected": true,
+  "stall_min_error_rad": 0.05999999989479665,
+  "stall_max_error_rad": 0.09000000000000008,
+  "stall_final_error_rad": 0.05999999989479665,
+  "stall_peak_stable_sim_sec": 0.30199999999990723,
+  "stall_min_velocity_rad_sec": 0.1000000003469149,
+  "stall_max_velocity_rad_sec": 0.10000000035453153,
+  "maximum_penetration_m": 0.0,
+  "block_z_before": 0.7749999130026918,
+  "block_z_after": 0.8465110951503027,
+  "lift_m": 0.07151118214761087,
+  "minimum_hold_z": 0.840763945845784,
+  "hold_sim_sec": 5.0,
+  "hold_wall_sec": 5.871917557000415,
+  "reset_success": true,
+  "sim_restart_index": 0
+}

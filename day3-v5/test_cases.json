@@ -1,0 +1,1209 @@
+{
+  "schema_version": 2,
+  "selection": "stratified_complete_pose_preflight",
+  "shuffle_seed": 20260825,
+  "block_yaw_deg": 0.0,
+  "case_count": 50,
+  "cases": [
+    {
+      "case_id": "r1c4_sample1",
+      "grid_row": 1,
+      "grid_col": 4,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.2828354200249603,
+        0.020449741291758902,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.0828354200249603,
+        0.020449741291758902,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 9.255114340973,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.40536418006431885,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 1
+    },
+    {
+      "case_id": "r2c3_sample1",
+      "grid_row": 2,
+      "grid_col": 3,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.29876473409177456,
+        -0.005683275274733574,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.09876473409177455,
+        -0.005683275274733574,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 16.230357839530104,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.5401587480203052,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 2
+    },
+    {
+      "case_id": "r2c1_sample1",
+      "grid_row": 2,
+      "grid_col": 1,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.29824317936318095,
+        -0.02199307828266986,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.09824317936318094,
+        -0.02199307828266986,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 16.338775853942604,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.5422834936710943,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 3
+    },
+    {
+      "case_id": "r2c5_sample2",
+      "grid_row": 2,
+      "grid_col": 5,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.2958895123771743,
+        0.028343734877890547,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.0958895123771743,
+        0.028343734877890547,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 15.50836729500093,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.525941933684771,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 4
+    },
+    {
+      "case_id": "r2c4_sample2",
+      "grid_row": 2,
+      "grid_col": 4,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.29698330580673105,
+        0.017088771391318973,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.09698330580673103,
+        0.017088771391318973,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 15.613287160352012,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.5280101074824679,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 5
+    },
+    {
+      "case_id": "r3c2_sample2",
+      "grid_row": 3,
+      "grid_col": 2,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.30634670266629205,
+        -0.017645631669061294,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.10634670266629204,
+        -0.017645631669061294,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 19.94459873390225,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6141301856882049,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 6
+    },
+    {
+      "case_id": "r3c4_sample2",
+      "grid_row": 3,
+      "grid_col": 4,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.30089097716262464,
+        0.014604907637890664,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.10089097716262463,
+        0.014604907637890664,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 17.347767106761587,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.5622576086559827,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 7
+    },
+    {
+      "case_id": "r5c3_sample2",
+      "grid_row": 5,
+      "grid_col": 3,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.324992863504351,
+        -0.0051755400316000275,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.12499286350435102,
+        -0.0051755400316000275,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 28.596628174688426,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6803153095093157,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 8
+    },
+    {
+      "case_id": "r4c4_sample2",
+      "grid_row": 4,
+      "grid_col": 4,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.31108079381317955,
+        0.016845903854459783,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.11108079381317953,
+        0.016845903854459783,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 22.132471297898565,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6583844898805933,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 9
+    },
+    {
+      "case_id": "r4c5_sample1",
+      "grid_row": 4,
+      "grid_col": 5,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.313492981135454,
+        0.021140655602793393,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.11349298113545397,
+        0.021140655602793393,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 23.389959076074447,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6840252356032126,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 10
+    },
+    {
+      "case_id": "r1c3_sample2",
+      "grid_row": 1,
+      "grid_col": 3,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.2848567258190918,
+        0.0057099068175141335,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.08485672581909182,
+        0.0057099068175141335,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 9.86649649617144,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.41696465728108145,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 11
+    },
+    {
+      "case_id": "r3c5_sample1",
+      "grid_row": 3,
+      "grid_col": 5,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.3006149675030169,
+        0.02992161535437196,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.1006149675030169,
+        0.02992161535437196,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 17.743369327007528,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.5701028322275996,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 12
+    },
+    {
+      "case_id": "r4c3_sample2",
+      "grid_row": 4,
+      "grid_col": 3,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.31037088519426076,
+        -0.006197759403403773,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.11037088519426075,
+        -0.006197759403403773,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 21.614381103454136,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6478681669449367,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 13
+    },
+    {
+      "case_id": "r4c5_sample2",
+      "grid_row": 4,
+      "grid_col": 5,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.3109988295187628,
+        0.02273777840625652,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.11099882951876278,
+        0.02273777840625652,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 22.270080022523754,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6611787730963301,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 14
+    },
+    {
+      "case_id": "r3c3_sample2",
+      "grid_row": 3,
+      "grid_col": 3,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.30414609759348743,
+        0.0034945662159747773,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.10414609759348742,
+        0.0034945662159747773,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 18.696850288570435,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.5891215725222401,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 15
+    },
+    {
+      "case_id": "r1c5_sample1",
+      "grid_row": 1,
+      "grid_col": 5,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.2885051043291189,
+        0.021531364997464192,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.0885051043291189,
+        0.021531364997464192,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 11.87464112424342,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.45532736794861295,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 16
+    },
+    {
+      "case_id": "r3c1_sample2",
+      "grid_row": 3,
+      "grid_col": 1,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.30416178063798305,
+        -0.029117251251784215,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.10416178063798304,
+        -0.029117251251784215,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 19.340402213470192,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6019882491474275,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 17
+    },
+    {
+      "case_id": "r5c4_sample1",
+      "grid_row": 5,
+      "grid_col": 4,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.3200455938177408,
+        0.019596534058442014,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.12004559381774077,
+        0.019596534058442014,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 26.463377141501507,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6884068414463322,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 18
+    },
+    {
+      "case_id": "r4c1_sample2",
+      "grid_row": 4,
+      "grid_col": 1,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.310125329502681,
+        -0.02114134190711241,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.110125329502681,
+        -0.02114134190711241,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 21.808071825433633,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6517912686787071,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 19
+    },
+    {
+      "case_id": "r3c5_sample2",
+      "grid_row": 3,
+      "grid_col": 5,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.3041683517177897,
+        0.029053796073572544,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.10416835171778971,
+        0.029053796073572544,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 19.340756969895992,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.601996549013982,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 20
+    },
+    {
+      "case_id": "r4c3_sample1",
+      "grid_row": 4,
+      "grid_col": 3,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.31807480144917694,
+        0.001285543109537414,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.11807480144917692,
+        0.001285543109537414,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 25.230390813529873,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6928249687293158,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 21
+    },
+    {
+      "case_id": "r1c1_sample1",
+      "grid_row": 1,
+      "grid_col": 1,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.2849062232357798,
+        -0.021521191637206494,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.08490622323577979,
+        -0.021521191637206494,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 10.234715019892263,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.4239561889521575,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 22
+    },
+    {
+      "case_id": "r5c1_sample1",
+      "grid_row": 5,
+      "grid_col": 1,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.32386569341490473,
+        -0.02138863264145865,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.12386569341490472,
+        -0.02138863264145865,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 28.369992987771496,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6812030473466637,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 23
+    },
+    {
+      "case_id": "r2c4_sample1",
+      "grid_row": 2,
+      "grid_col": 4,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.2978225568319266,
+        0.017947293431511975,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.09782255683192659,
+        0.017947293431511975,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 16.021340165935964,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.5360409735549581,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 24
+    },
+    {
+      "case_id": "r2c2_sample2",
+      "grid_row": 2,
+      "grid_col": 2,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.2992697096984675,
+        -0.014203122879755541,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.09926970969846749,
+        -0.014203122879755541,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 16.592949845468592,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.5473128966034648,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 25
+    },
+    {
+      "case_id": "r2c3_sample2",
+      "grid_row": 2,
+      "grid_col": 3,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.29008484258653866,
+        0.00407022456620286,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.09008484258653865,
+        0.00407022456620286,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 12.241972179085467,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.46240656400738644,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 26
+    },
+    {
+      "case_id": "r2c5_sample1",
+      "grid_row": 2,
+      "grid_col": 5,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.29854696389846574,
+        0.03072530715866706,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.09854696389846573,
+        0.03072530715866706,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 16.832378805800754,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.55203452451223,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 27
+    },
+    {
+      "case_id": "r1c4_sample2",
+      "grid_row": 1,
+      "grid_col": 4,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.28061260295597695,
+        0.012373209950629752,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.08061260295597694,
+        0.012373209950629752,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 8.025415403537725,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.3821910943256852,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 28
+    },
+    {
+      "case_id": "r4c2_sample2",
+      "grid_row": 4,
+      "grid_col": 2,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.31941670391841465,
+        -0.011464658597965673,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.11941670391841464,
+        -0.011464658597965673,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 25.97095947738056,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6901900280482698,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 29
+    },
+    {
+      "case_id": "r1c2_sample2",
+      "grid_row": 1,
+      "grid_col": 2,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.2891992377569626,
+        -0.01106927690937863,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.08919923775696259,
+        -0.01106927690937863,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 11.9211581954837,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.4562314422217024,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 30
+    },
+    {
+      "case_id": "r1c5_sample2",
+      "grid_row": 1,
+      "grid_col": 5,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.28507939152543577,
+        0.021671534701578073,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.08507939152543575,
+        0.021671534701578073,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 10.318894205059973,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.42555760963170974,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 31
+    },
+    {
+      "case_id": "r5c5_sample1",
+      "grid_row": 5,
+      "grid_col": 5,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.32788837462273995,
+        0.022017089389228486,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.12788837462273994,
+        0.022017089389228486,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 30.371576568741304,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6731639256330988,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 32
+    },
+    {
+      "case_id": "r3c4_sample1",
+      "grid_row": 3,
+      "grid_col": 4,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.30602756250370655,
+        0.014828978285378075,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.10602756250370654,
+        0.014828978285378075,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 19.727050424794093,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6097617873471364,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 33
+    },
+    {
+      "case_id": "r4c1_sample1",
+      "grid_row": 4,
+      "grid_col": 1,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.31145559350605356,
+        -0.022060521942054538,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.11145559350605355,
+        -0.022060521942054538,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 22.461304591329313,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6650710804723836,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 34
+    },
+    {
+      "case_id": "r1c2_sample1",
+      "grid_row": 1,
+      "grid_col": 2,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.28055938264145686,
+        -0.010475046994959648,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.08055938264145684,
+        -0.010475046994959648,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 7.9656100962839655,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.3810687332537428,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 35
+    },
+    {
+      "case_id": "r2c2_sample1",
+      "grid_row": 2,
+      "grid_col": 2,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.29727381724101903,
+        -0.015599740325255552,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.09727381724101902,
+        -0.015599740325255552,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 15.708767315233333,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.529883267792407,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 36
+    },
+    {
+      "case_id": "r5c2_sample2",
+      "grid_row": 5,
+      "grid_col": 2,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.3280302269992929,
+        -0.012705980673962187,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.1280302269992929,
+        -0.012705980673962187,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 30.197098865959802,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6738822247383502,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 37
+    },
+    {
+      "case_id": "r3c2_sample1",
+      "grid_row": 3,
+      "grid_col": 2,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.3088323650525319,
+        -0.013388383767955973,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.10883236505253191,
+        -0.013388383767955973,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 21.00153817862703,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6354471567059847,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 38
+    },
+    {
+      "case_id": "r4c4_sample1",
+      "grid_row": 4,
+      "grid_col": 4,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.3129423454938753,
+        0.019469740233143892,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.11294234549387527,
+        0.019469740233143892,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 23.079266734512366,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6776788204429958,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 39
+    },
+    {
+      "case_id": "r1c3_sample1",
+      "grid_row": 1,
+      "grid_col": 3,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.28666679271105394,
+        0.0035776937949957843,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.08666679271105393,
+        0.0035776937949957843,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 10.677395918796506,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.4324007472318723,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 40
+    },
+    {
+      "case_id": "r5c5_sample2",
+      "grid_row": 5,
+      "grid_col": 5,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.3247417497630615,
+        0.02227500642376872,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.12474174976306152,
+        0.02227500642376872,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 28.827774953441768,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6794056535752668,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 41
+    },
+    {
+      "case_id": "r5c3_sample1",
+      "grid_row": 5,
+      "grid_col": 3,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.321218958849531,
+        0.00123893193194944,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.12121895884953099,
+        0.00123893193194944,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 26.741324741100055,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6873789381090525,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 42
+    },
+    {
+      "case_id": "r4c2_sample1",
+      "grid_row": 4,
+      "grid_col": 2,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.3173246101522544,
+        -0.019050598169800488,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.11732461015225437,
+        -0.019050598169800488,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 25.143874059674268,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6931279931761842,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 43
+    },
+    {
+      "case_id": "r5c1_sample2",
+      "grid_row": 5,
+      "grid_col": 1,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.3222246508851866,
+        -0.023623568682427626,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.12222465088518658,
+        -0.023623568682427626,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 27.647145333148632,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6839806480315416,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 44
+    },
+    {
+      "case_id": "r2c1_sample2",
+      "grid_row": 2,
+      "grid_col": 1,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.2928309305753366,
+        -0.031862370088952575,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.09283093057533659,
+        -0.031862370088952575,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 14.27776187209593,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.5018533425401348,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 45
+    },
+    {
+      "case_id": "r1c1_sample2",
+      "grid_row": 1,
+      "grid_col": 1,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.2858979392710331,
+        -0.02720114992132973,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.08589793927103306,
+        -0.02720114992132973,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 10.907334513160231,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.4367829291535976,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 46
+    },
+    {
+      "case_id": "r5c2_sample1",
+      "grid_row": 5,
+      "grid_col": 2,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.3257778564560825,
+        -0.019271975071884266,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.12577785645608247,
+        -0.019271975071884266,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 29.242250444187015,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6777548755625298,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 47
+    },
+    {
+      "case_id": "r5c4_sample2",
+      "grid_row": 5,
+      "grid_col": 4,
+      "repeat": 2,
+      "planned_base_xyz": [
+        0.32730793854413653,
+        0.018064692336546687,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.12730793854413652,
+        0.018064692336546687,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 29.963660316126692,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6748351358421336,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 48
+    },
+    {
+      "case_id": "r3c1_sample1",
+      "grid_row": 3,
+      "grid_col": 1,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.3078546946658377,
+        -0.021782643993608672,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.10785469466583769,
+        -0.021782643993608672,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 20.769325174522475,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.6307544356535473,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 49
+    },
+    {
+      "case_id": "r3c3_sample1",
+      "grid_row": 3,
+      "grid_col": 3,
+      "repeat": 1,
+      "planned_base_xyz": [
+        0.3013700992285803,
+        0.0042561449838091694,
+        0.025
+      ],
+      "planned_world_xyz": [
+        0.10137009922858031,
+        0.0042561449838091694,
+        0.775
+      ],
+      "preflight": {
+        "status": "complete_pose_reachable",
+        "tilt_deg": 17.41887149202915,
+        "contour_orientation_deg": 90.0,
+        "minimum_joint_margin_rad": 0.5636703544230477,
+        "trajectory_waypoint_count": 62
+      },
+      "trial_id": 50
+    }
+  ]
+}
